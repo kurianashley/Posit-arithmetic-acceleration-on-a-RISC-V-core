@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2016.4 (64-bit)
+# SW Build 1756540 on Mon Jan 23 19:11:23 MST 2017
+# IP Build 1755317 on Mon Jan 23 20:30:07 MST 2017
+# Start of session at: Mon May 09 12:22:48 2022
+# Process ID: 38712
+# Current directory: C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.runs/synth_1
+# Command line: vivado.exe -log RV32IMF_XPosit_2_Rocc.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source RV32IMF_XPosit_2_Rocc.tcl
+# Log file: C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.runs/synth_1/RV32IMF_XPosit_2_Rocc.vds
+# Journal file: C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source RV32IMF_XPosit_2_Rocc.tcl -notrace

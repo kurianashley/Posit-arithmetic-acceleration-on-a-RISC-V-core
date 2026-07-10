@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xc7a50tcsg324-1" LaunchTime="1652079223">
+  <File Type="PWROPT-DRC" Name="RV32IMF_XPosit_2_Rocc_drc_pwropted.rpt"/>
+  <File Type="OPT-METHODOLOGY-DRC" Name="RV32IMF_XPosit_2_Rocc_methodology_drc_opted.rpt"/>
+  <File Type="INIT-TIMING" Name="RV32IMF_XPosit_2_Rocc_timing_summary_init.rpt"/>
+  <File Type="ROUTE-PWR-RPX" Name="RV32IMF_XPosit_2_Rocc_power_routed.rpx"/>
+  <File Type="PA-TCL" Name="RV32IMF_XPosit_2_Rocc.tcl"/>
+  <File Type="OPT-HWDEF" Name="RV32IMF_XPosit_2_Rocc.hwdef"/>
+  <File Type="RDI-RDI" Name="RV32IMF_XPosit_2_Rocc.vdi"/>
+  <File Type="OPT-DCP" Name="RV32IMF_XPosit_2_Rocc_opt.dcp"/>
+  <File Type="OPT-DRC" Name="RV32IMF_XPosit_2_Rocc_drc_opted.rpt"/>
+  <File Type="OPT-TIMING" Name="RV32IMF_XPosit_2_Rocc_timing_summary_opted.rpt"/>
+  <File Type="PWROPT-DCP" Name="RV32IMF_XPosit_2_Rocc_pwropt.dcp"/>
+  <File Type="PWROPT-TIMING" Name="RV32IMF_XPosit_2_Rocc_timing_summary_pwropted.rpt"/>
+  <File Type="PLACE-DCP" Name="RV32IMF_XPosit_2_Rocc_placed.dcp"/>
+  <File Type="PLACE-IO" Name="RV32IMF_XPosit_2_Rocc_io_placed.rpt"/>
+  <File Type="PLACE-CLK" Name="RV32IMF_XPosit_2_Rocc_clock_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL" Name="RV32IMF_XPosit_2_Rocc_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="RV32IMF_XPosit_2_Rocc_utilization_placed.pb"/>
+  <File Type="PLACE-CTRL" Name="RV32IMF_XPosit_2_Rocc_control_sets_placed.rpt"/>
+  <File Type="PLACE-SIMILARITY" Name="RV32IMF_XPosit_2_Rocc_incremental_reuse_placed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="RV32IMF_XPosit_2_Rocc_incremental_reuse_pre_placed.rpt"/>
+  <File Type="PLACE-TIMING" Name="RV32IMF_XPosit_2_Rocc_timing_summary_placed.rpt"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="RV32IMF_XPosit_2_Rocc_postplace_pwropt.dcp"/>
+  <File Type="POSTPLACE-PWROPT-TIMING" Name="RV32IMF_XPosit_2_Rocc_timing_summary_postplace_pwropted.rpt"/>
+  <File Type="PHYSOPT-DCP" Name="RV32IMF_XPosit_2_Rocc_physopt.dcp"/>
+  <File Type="PHYSOPT-DRC" Name="RV32IMF_XPosit_2_Rocc_drc_physopted.rpt"/>
+  <File Type="PHYSOPT-TIMING" Name="RV32IMF_XPosit_2_Rocc_timing_summary_physopted.rpt"/>
+  <File Type="ROUTE-ERROR-DCP" Name="RV32IMF_XPosit_2_Rocc_routed_error.dcp"/>
+  <File Type="ROUTE-DCP" Name="RV32IMF_XPosit_2_Rocc_routed.dcp"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="RV32IMF_XPosit_2_Rocc_routed_bb.dcp"/>
+  <File Type="ROUTE-DRC" Name="RV32IMF_XPosit_2_Rocc_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-PB" Name="RV32IMF_XPosit_2_Rocc_drc_routed.pb"/>
+  <File Type="BG-BIN" Name="RV32IMF_XPosit_2_Rocc.bin"/>
+  <File Type="ROUTE-DRC-RPX" Name="RV32IMF_XPosit_2_Rocc_drc_routed.rpx"/>
+  <File Type="BG-DRC" Name="RV32IMF_XPosit_2_Rocc.drc"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="RV32IMF_XPosit_2_Rocc_methodology_drc_routed.rpt"/>
+  <File Type="BITSTR-MSK" Name="RV32IMF_XPosit_2_Rocc.msk"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="RV32IMF_XPosit_2_Rocc_methodology_drc_routed.rpx"/>
+  <File Type="BG-BGN" Name="RV32IMF_XPosit_2_Rocc.bgn"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="RV32IMF_XPosit_2_Rocc_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-PWR" Name="RV32IMF_XPosit_2_Rocc_power_routed.rpt"/>
+  <File Type="ROUTE-PWR-SUM" Name="RV32IMF_XPosit_2_Rocc_power_summary_routed.pb"/>
+  <File Type="ROUTE-STATUS" Name="RV32IMF_XPosit_2_Rocc_route_status.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="RV32IMF_XPosit_2_Rocc_route_status.pb"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="RV32IMF_XPosit_2_Rocc_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-TIMING-PB" Name="RV32IMF_XPosit_2_Rocc_timing_summary_routed.pb"/>
+  <File Type="ROUTE-TIMING-RPX" Name="RV32IMF_XPosit_2_Rocc_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-SIMILARITY" Name="RV32IMF_XPosit_2_Rocc_incremental_reuse_routed.rpt"/>
+  <File Type="ROUTE-CLK" Name="RV32IMF_XPosit_2_Rocc_clock_utilization_routed.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="RV32IMF_XPosit_2_Rocc_postroute_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="RV32IMF_XPosit_2_Rocc_postroute_physopt_bb.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="RV32IMF_XPosit_2_Rocc_timing_summary_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="RV32IMF_XPosit_2_Rocc_timing_summary_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="RV32IMF_XPosit_2_Rocc_timing_summary_postroute_physopted.rpx"/>
+  <File Type="BG-BIT" Name="RV32IMF_XPosit_2_Rocc.bit"/>
+  <File Type="BITSTR-RBT" Name="RV32IMF_XPosit_2_Rocc.rbt"/>
+  <File Type="BITSTR-NKY" Name="RV32IMF_XPosit_2_Rocc.nky"/>
+  <File Type="BITSTR-BMM" Name="RV32IMF_XPosit_2_Rocc_bd.bmm"/>
+  <File Type="BITSTR-MMI" Name="RV32IMF_XPosit_2_Rocc.mmi"/>
+  <File Type="BITSTR-SYSDEF" Name="RV32IMF_XPosit_2_Rocc.sysdef"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/new/RV32IMF_XPosit_2_Rocc.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="RV32IMF_XPosit_2_Rocc"/>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2016">
+      <Desc>Default settings for Implementation.</Desc>
+    </StratHandle>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+  </Strategy>
+</GenRun>

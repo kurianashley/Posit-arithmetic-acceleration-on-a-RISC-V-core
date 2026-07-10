@@ -1,0 +1,79 @@
+Copyright 1986-2016 Xilinx, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2016.4 (win64) Build 1756540 Mon Jan 23 19:11:23 MST 2017
+| Date         : Mon May 09 15:19:28 2022
+| Host         : LAPTOP-EMNJO795 running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file RV32IMF_XPosit_3_control_sets_placed.rpt
+| Design       : RV32IMF_XPosit_3
+| Device       : xc7a50t
+---------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Flip-Flop Distribution
+3. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Number of unique control sets                            |    16 |
+| Unused register locations in slices containing registers |    28 |
++----------------------------------------------------------+-------+
+
+
+2. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |             459 |          181 |
+| No           | No                    | Yes                    |               0 |            0 |
+| No           | Yes                   | No                     |             120 |           69 |
+| Yes          | No                    | No                     |               9 |            4 |
+| Yes          | No                    | Yes                    |               0 |            0 |
+| Yes          | Yes                   | No                     |             224 |          135 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+3. Detailed Control Set Information
+-----------------------------------
+
++----------------+--------------------------------------+-----------------------------------+------------------+----------------+
+|  Clock Signal  |             Enable Signal            |          Set/Reset Signal         | Slice Load Count | Bel Load Count |
++----------------+--------------------------------------+-----------------------------------+------------------+----------------+
+|  clk_IBUF_BUFG | control_RISCV//i___0_n_0             |                                   |                1 |              1 |
+|  clk_IBUF_BUFG | control_RISCV//i__n_0                |                                   |                1 |              4 |
+|  clk_IBUF_BUFG | control_RISCV/sel[3]_i_1_n_0         |                                   |                2 |              4 |
+|  clk_IBUF_BUFG |                                      | control_RISCV/ID_EX_Imm_reg[10]   |                2 |              5 |
+|  clk_IBUF_BUFG |                                      | datapath_RISCV/IF_ID_NPC_reg[3]_0 |                8 |             16 |
+|  clk_IBUF_BUFG |                                      | datapath_RISCV/SR[0]              |               21 |             32 |
+|  clk_IBUF_BUFG |                                      | datapath_RISCV/rdData2_reg[31][0] |               19 |             32 |
+|  clk_IBUF_BUFG | datapath_RISCV/E[0]                  | rst_IBUF                          |               20 |             32 |
+|  clk_IBUF_BUFG | datapath_RISCV/regfile_reg[2][31][0] | rst_IBUF                          |               20 |             32 |
+|  clk_IBUF_BUFG | datapath_RISCV/regfile_reg[3][31][0] | rst_IBUF                          |               19 |             32 |
+|  clk_IBUF_BUFG | datapath_RISCV/regfile_reg[4][31][0] | rst_IBUF                          |               19 |             32 |
+|  clk_IBUF_BUFG | datapath_RISCV/regfile_reg[5][31][0] | rst_IBUF                          |               19 |             32 |
+|  clk_IBUF_BUFG | datapath_RISCV/regfile_reg[6][31][0] | rst_IBUF                          |               19 |             32 |
+|  clk_IBUF_BUFG | datapath_RISCV/regfile_reg[7][31][0] | rst_IBUF                          |               19 |             32 |
+|  clk_IBUF_BUFG |                                      | rst_IBUF                          |               19 |             35 |
+|  clk_IBUF_BUFG |                                      |                                   |              181 |            459 |
++----------------+--------------------------------------+-----------------------------------+------------------+----------------+
+
+
++--------+-----------------------+
+| Fanout | Number of ControlSets |
++--------+-----------------------+
+| 1      |                     1 |
+| 4      |                     2 |
+| 5      |                     1 |
+| 16+    |                    12 |
++--------+-----------------------+
+
+

@@ -1,0 +1,1350 @@
+#-----------------------------------------------------------
+# Vivado v2016.4 (64-bit)
+# SW Build 1756540 on Mon Jan 23 19:11:23 MST 2017
+# IP Build 1755317 on Mon Jan 23 20:30:07 MST 2017
+# Start of session at: Mon May 09 12:22:48 2022
+# Process ID: 38712
+# Current directory: C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.runs/synth_1
+# Command line: vivado.exe -log RV32IMF_XPosit_2_Rocc.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source RV32IMF_XPosit_2_Rocc.tcl
+# Log file: C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.runs/synth_1/RV32IMF_XPosit_2_Rocc.vds
+# Journal file: C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source RV32IMF_XPosit_2_Rocc.tcl -notrace
+Command: synth_design -top RV32IMF_XPosit_2_Rocc -part xc7a50tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a50t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a50t'
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 33304 
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:04 ; elapsed = 00:00:06 . Memory (MB): peak = 277.922 ; gain = 68.512
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'RV32IMF_XPosit_2_Rocc' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:24]
+	Parameter word_size bound to: 32 - type: integer 
+INFO: [Synth 8-638] synthesizing module 'Done_Multiplexer_2ch' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:577]
+	Parameter word_size bound to: 32 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'Done_Multiplexer_2ch' (1#1) [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:577]
+INFO: [Synth 8-638] synthesizing module 'RISC_V' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:585]
+	Parameter word_size bound to: 32 - type: integer 
+INFO: [Synth 8-638] synthesizing module 'Instruction_Memory_Unit' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:657]
+	Parameter word_size bound to: 32 - type: integer 
+	Parameter memory_size bound to: 15 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'Instruction_Memory_Unit' (2#1) [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:657]
+INFO: [Synth 8-638] synthesizing module 'regbank' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:893]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator !== with logical equality operator != [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:920]
+INFO: [Synth 8-256] done synthesizing module 'regbank' (3#1) [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:893]
+INFO: [Synth 8-638] synthesizing module 'Data_Memory_Unit' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:638]
+	Parameter word_size bound to: 32 - type: integer 
+	Parameter memory_size bound to: 256 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'Data_Memory_Unit' (4#1) [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:638]
+INFO: [Synth 8-638] synthesizing module 'Multiplexer_2ch' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:753]
+	Parameter word_size bound to: 32 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'Multiplexer_2ch' (5#1) [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:753]
+INFO: [Synth 8-638] synthesizing module 'controlpath' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:763]
+	Parameter op_size bound to: 4 - type: integer 
+	Parameter word_size bound to: 32 - type: integer 
+	Parameter s0 bound to: 3'b000 
+	Parameter s1 bound to: 3'b001 
+	Parameter s2 bound to: 3'b010 
+	Parameter s3 bound to: 3'b011 
+	Parameter s4 bound to: 3'b100 
+	Parameter s5 bound to: 3'b101 
+	Parameter R_type bound to: 7'b0110011 
+	Parameter I_type bound to: 7'b0010011 
+	Parameter S_type bound to: 7'b0100011 
+	Parameter SB_type bound to: 7'b1100011 
+	Parameter NONE bound to: 7'bxxxxxxx 
+	Parameter I_type_LW bound to: 7'b0000011 
+	Parameter Posit_custom_0 bound to: 7'b0001011 
+	Parameter ADD bound to: 4'b0000 
+	Parameter SUB bound to: 4'b0001 
+	Parameter OR bound to: 4'b0010 
+	Parameter AND bound to: 4'b0011 
+	Parameter XOR bound to: 4'b0100 
+	Parameter XORI bound to: 4'b0101 
+	Parameter ADDI bound to: 4'b0110 
+	Parameter LW bound to: 4'b0111 
+	Parameter SW bound to: 4'b1000 
+	Parameter BEQ bound to: 4'b1001 
+	Parameter BNQ bound to: 4'b1010 
+	Parameter MUL bound to: 4'b1011 
+	Parameter DIV bound to: 4'b1100 
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:844]
+INFO: [Synth 8-256] done synthesizing module 'controlpath' (6#1) [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:763]
+INFO: [Synth 8-638] synthesizing module 'datapath' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:927]
+	Parameter s0 bound to: 3'b000 
+	Parameter s1 bound to: 3'b001 
+	Parameter s2 bound to: 3'b010 
+	Parameter s3 bound to: 3'b011 
+	Parameter s4 bound to: 3'b100 
+	Parameter s5 bound to: 3'b101 
+	Parameter word_size bound to: 32 - type: integer 
+	Parameter R_type bound to: 7'b0110011 
+	Parameter I_type bound to: 7'b0010011 
+	Parameter S_type bound to: 7'b0100011 
+	Parameter SB_type bound to: 7'b1100011 
+	Parameter NONE bound to: 7'bxxxxxxx 
+	Parameter I_type_LW bound to: 7'b0000011 
+INFO: [Synth 8-4471] merging register 'MEM_WB_ALUout_reg[31:0]' into 'IF_MUX_DATA1_reg[31:0]' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:1019]
+INFO: [Synth 8-256] done synthesizing module 'datapath' (7#1) [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:927]
+INFO: [Synth 8-638] synthesizing module 'Alu_RISCV' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:689]
+	Parameter word_size bound to: 32 - type: integer 
+	Parameter op_size bound to: 4 - type: integer 
+	Parameter ADD bound to: 4'b0000 
+	Parameter SUB bound to: 4'b0001 
+	Parameter OR bound to: 4'b0010 
+	Parameter AND bound to: 4'b0011 
+	Parameter XOR bound to: 4'b0100 
+	Parameter XORI bound to: 4'b0101 
+	Parameter ADDI bound to: 4'b0110 
+	Parameter LW bound to: 4'b0111 
+	Parameter SW bound to: 4'b1000 
+	Parameter BEQ bound to: 4'b1001 
+	Parameter BNQ bound to: 4'b1010 
+	Parameter MUL bound to: 4'b1011 
+	Parameter DIV bound to: 4'b1100 
+INFO: [Synth 8-256] done synthesizing module 'Alu_RISCV' (8#1) [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:689]
+INFO: [Synth 8-638] synthesizing module 'Alu_RISCV_BRANCH' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:622]
+	Parameter word_size bound to: 32 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'Alu_RISCV_BRANCH' (9#1) [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:622]
+INFO: [Synth 8-256] done synthesizing module 'RISC_V' (10#1) [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:585]
+INFO: [Synth 8-638] synthesizing module 'PositFPU_32' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:56]
+	Parameter word_size bound to: 32 - type: integer 
+	Parameter es bound to: 2 - type: integer 
+	Parameter custom_op_size bound to: 2 - type: integer 
+INFO: [Synth 8-638] synthesizing module 'Positregbank' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:207]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator !== with logical equality operator != [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:228]
+INFO: [Synth 8-256] done synthesizing module 'Positregbank' (11#1) [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:207]
+INFO: [Synth 8-638] synthesizing module 'Posit_Multiplexer_2ch' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:236]
+	Parameter word_size bound to: 32 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'Posit_Multiplexer_2ch' (12#1) [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:236]
+INFO: [Synth 8-638] synthesizing module 'Posit_extract_block' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:248]
+	Parameter word_size bound to: 32 - type: integer 
+	Parameter es bound to: 3 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'Posit_extract_block' (13#1) [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:248]
+WARNING: [Synth 8-689] width (2) of port connection 'A_exp' does not match port width (3) of module 'Posit_extract_block' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:77]
+WARNING: [Synth 8-689] width (28) of port connection 'A_frac' does not match port width (27) of module 'Posit_extract_block' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:77]
+WARNING: [Synth 8-689] width (2) of port connection 'B_exp' does not match port width (3) of module 'Posit_extract_block' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:77]
+WARNING: [Synth 8-689] width (28) of port connection 'B_frac' does not match port width (27) of module 'Posit_extract_block' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:77]
+INFO: [Synth 8-638] synthesizing module 'add_block_Posit' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:303]
+	Parameter N bound to: 32 - type: integer 
+	Parameter es bound to: 3 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'add_block_Posit' (14#1) [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:303]
+WARNING: [Synth 8-689] width (2) of port connection 'A_exp' does not match port width (3) of module 'add_block_Posit' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:79]
+WARNING: [Synth 8-689] width (28) of port connection 'A_frac' does not match port width (27) of module 'add_block_Posit' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:79]
+WARNING: [Synth 8-689] width (2) of port connection 'B_exp' does not match port width (3) of module 'add_block_Posit' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:79]
+WARNING: [Synth 8-689] width (28) of port connection 'B_frac' does not match port width (27) of module 'add_block_Posit' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:79]
+WARNING: [Synth 8-689] width (2) of port connection 'add_Result_exp' does not match port width (3) of module 'add_block_Posit' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:80]
+WARNING: [Synth 8-689] width (27) of port connection 'add_Result_frac' does not match port width (26) of module 'add_block_Posit' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:80]
+INFO: [Synth 8-638] synthesizing module 'mul_block_Posit' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:384]
+	Parameter N bound to: 32 - type: integer 
+	Parameter es bound to: 3 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'mul_block_Posit' (15#1) [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:384]
+WARNING: [Synth 8-689] width (2) of port connection 'A_exp' does not match port width (3) of module 'mul_block_Posit' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:81]
+WARNING: [Synth 8-689] width (28) of port connection 'A_frac' does not match port width (27) of module 'mul_block_Posit' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:81]
+WARNING: [Synth 8-689] width (2) of port connection 'B_exp' does not match port width (3) of module 'mul_block_Posit' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:81]
+WARNING: [Synth 8-689] width (28) of port connection 'B_frac' does not match port width (27) of module 'mul_block_Posit' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:81]
+WARNING: [Synth 8-689] width (2) of port connection 'mul_Result_exp' does not match port width (3) of module 'mul_block_Posit' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:82]
+WARNING: [Synth 8-689] width (27) of port connection 'mul_Result_frac' does not match port width (26) of module 'mul_block_Posit' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:82]
+INFO: [Synth 8-638] synthesizing module 'div_block_Posit' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:430]
+	Parameter N bound to: 32 - type: integer 
+	Parameter es bound to: 3 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'div_block_Posit' (16#1) [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:430]
+WARNING: [Synth 8-689] width (2) of port connection 'A_exp' does not match port width (3) of module 'div_block_Posit' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:83]
+WARNING: [Synth 8-689] width (28) of port connection 'A_frac' does not match port width (27) of module 'div_block_Posit' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:83]
+WARNING: [Synth 8-689] width (2) of port connection 'B_exp' does not match port width (3) of module 'div_block_Posit' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:83]
+WARNING: [Synth 8-689] width (28) of port connection 'B_frac' does not match port width (27) of module 'div_block_Posit' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:83]
+WARNING: [Synth 8-689] width (2) of port connection 'div_Result_exp' does not match port width (3) of module 'div_block_Posit' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:84]
+WARNING: [Synth 8-689] width (27) of port connection 'div_Result_frac' does not match port width (26) of module 'div_block_Posit' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:84]
+INFO: [Synth 8-638] synthesizing module 'Posit_encoder_block' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:492]
+	Parameter N bound to: 32 - type: integer 
+	Parameter es bound to: 2 - type: integer 
+WARNING: [Synth 8-324] index -1 out of range [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:511]
+WARNING: [Synth 8-324] index -2 out of range [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:511]
+WARNING: [Synth 8-324] index -3 out of range [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:511]
+WARNING: [Synth 8-324] index -4 out of range [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:511]
+WARNING: [Synth 8-324] index -5 out of range [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:511]
+WARNING: [Synth 8-324] index -6 out of range [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:511]
+WARNING: [Synth 8-324] index -7 out of range [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:511]
+WARNING: [Synth 8-324] index -8 out of range [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:511]
+WARNING: [Synth 8-324] index -9 out of range [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:511]
+WARNING: [Synth 8-324] index -10 out of range [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:511]
+WARNING: [Synth 8-324] index -11 out of range [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:511]
+WARNING: [Synth 8-324] index -12 out of range [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:511]
+WARNING: [Synth 8-324] index -13 out of range [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:511]
+WARNING: [Synth 8-324] index -14 out of range [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:511]
+WARNING: [Synth 8-324] index -15 out of range [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:511]
+WARNING: [Synth 8-324] index -16 out of range [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:511]
+WARNING: [Synth 8-324] index -17 out of range [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:511]
+WARNING: [Synth 8-324] index -18 out of range [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:511]
+WARNING: [Synth 8-324] index -19 out of range [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:511]
+WARNING: [Synth 8-324] index -20 out of range [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:511]
+WARNING: [Synth 8-324] index -21 out of range [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:511]
+WARNING: [Synth 8-324] index -22 out of range [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:511]
+WARNING: [Synth 8-324] index -23 out of range [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:511]
+WARNING: [Synth 8-324] index -24 out of range [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:511]
+WARNING: [Synth 8-324] index -25 out of range [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:511]
+WARNING: [Synth 8-324] index -26 out of range [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:511]
+WARNING: [Synth 8-324] index -27 out of range [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:511]
+WARNING: [Synth 8-324] index -28 out of range [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:511]
+INFO: [Synth 8-256] done synthesizing module 'Posit_encoder_block' (17#1) [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:492]
+INFO: [Synth 8-638] synthesizing module 'Posit_controlpath' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:131]
+	Parameter custom_op_size bound to: 2 - type: integer 
+	Parameter word_size bound to: 32 - type: integer 
+	Parameter sp0 bound to: 2'b00 
+	Parameter sp1 bound to: 2'b01 
+	Parameter sp2 bound to: 2'b10 
+	Parameter sp3 bound to: 2'b11 
+	Parameter custom_0_type bound to: 7'b0001011 
+	Parameter custom_ADD bound to: 2'b00 
+	Parameter custom_MUL bound to: 2'b10 
+	Parameter custom_DIV bound to: 2'b11 
+INFO: [Synth 8-226] default block is never used [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:178]
+INFO: [Synth 8-256] done synthesizing module 'Posit_controlpath' (18#1) [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:131]
+INFO: [Synth 8-638] synthesizing module 'Posit_datapath' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:539]
+	Parameter custom_op_size bound to: 2 - type: integer 
+	Parameter word_size bound to: 32 - type: integer 
+	Parameter es bound to: 2 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'Posit_datapath' (19#1) [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:539]
+INFO: [Synth 8-638] synthesizing module 'PositMultiplexer3c_h' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:122]
+	Parameter word_size bound to: 32 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'PositMultiplexer3c_h' (20#1) [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:122]
+INFO: [Synth 8-638] synthesizing module 'Posit_Multiplexer_3ch_reg_N' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:114]
+	Parameter word_size bound to: 32 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'Posit_Multiplexer_3ch_reg_N' (21#1) [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:114]
+INFO: [Synth 8-638] synthesizing module 'Posit_Multiplexer_3ch_exp' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:106]
+	Parameter word_size bound to: 32 - type: integer 
+	Parameter es bound to: 2 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'Posit_Multiplexer_3ch_exp' (22#1) [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:106]
+INFO: [Synth 8-638] synthesizing module 'Posit_Multiplexer_3ch_frac' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:98]
+	Parameter word_size bound to: 32 - type: integer 
+	Parameter es bound to: 2 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'Posit_Multiplexer_3ch_frac' (23#1) [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:98]
+INFO: [Synth 8-256] done synthesizing module 'PositFPU_32' (24#1) [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:56]
+INFO: [Synth 8-256] done synthesizing module 'RV32IMF_XPosit_2_Rocc' (25#1) [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:24]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rst
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port MEM_WB_IR[31]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port MEM_WB_IR[30]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port MEM_WB_IR[29]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port MEM_WB_IR[28]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port MEM_WB_IR[27]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port MEM_WB_IR[26]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port MEM_WB_IR[25]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port MEM_WB_IR[14]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port MEM_WB_IR[6]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port MEM_WB_IR[5]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port MEM_WB_IR[4]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port MEM_WB_IR[3]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port MEM_WB_IR[2]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port MEM_WB_IR[1]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port MEM_WB_IR[0]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData1[31]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData1[30]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData1[29]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData1[28]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData1[27]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData1[26]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData1[25]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData1[24]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData1[23]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData1[22]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData1[21]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData1[20]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData1[19]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData1[18]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData1[17]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData1[16]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData1[15]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData1[14]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData1[13]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData1[12]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData1[11]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData1[10]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData1[9]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData1[8]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData1[7]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData1[6]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData1[5]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData1[4]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData1[3]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData1[2]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData1[1]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData1[0]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData2[31]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData2[30]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData2[29]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData2[28]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData2[27]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData2[26]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData2[25]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData2[24]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData2[23]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData2[22]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData2[21]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData2[20]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData2[19]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData2[18]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData2[17]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData2[16]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData2[15]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData2[14]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData2[13]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData2[12]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData2[11]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData2[10]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData2[9]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData2[8]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData2[7]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData2[6]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData2[5]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData2[4]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData2[3]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData2[2]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData2[1]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port rdData2[0]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port ID_EX_B[31]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port ID_EX_B[30]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port ID_EX_B[29]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port ID_EX_B[28]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port ID_EX_B[27]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port ID_EX_B[26]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port ID_EX_B[25]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port ID_EX_B[24]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port ID_EX_B[23]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port ID_EX_B[22]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port ID_EX_B[21]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port ID_EX_B[20]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port ID_EX_B[19]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port ID_EX_B[18]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port ID_EX_B[17]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port ID_EX_B[16]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port ID_EX_B[15]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port ID_EX_B[14]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port ID_EX_B[13]
+WARNING: [Synth 8-3331] design Posit_datapath has unconnected port ID_EX_B[12]
+INFO: [Common 17-14] Message 'Synth 8-3331' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:05 ; elapsed = 00:00:07 . Memory (MB): peak = 325.883 ; gain = 116.473
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:05 ; elapsed = 00:00:07 . Memory (MB): peak = 325.883 ; gain = 116.473
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a50tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:05 ; elapsed = 00:00:07 . Memory (MB): peak = 325.883 ; gain = 116.473
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xc7a50tcsg324-1
+INFO: [Synth 8-5546] ROM "regfile_reg[0]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[1]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[2]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[3]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[4]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[5]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[6]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[7]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[8]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[9]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[10]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[11]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[12]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[13]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[14]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[15]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[16]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[17]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[18]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[19]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[20]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[21]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[22]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[23]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[24]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[25]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[26]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[27]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[28]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[29]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[30]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[31]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rdData10" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rdData20" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5545] ROM "c" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-802] inferred FSM for state register 'curr_state_reg' in module 'controlpath'
+INFO: [Synth 8-5546] ROM "ALU_srcA0" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ALU_srcB0" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5544] ROM "sel0" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "sel0" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "sel0" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5546] ROM "MemWrite0" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5544] ROM "MemRead0" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5546] ROM "PC_src1" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5544] ROM "type" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ALU_srcA" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "MemWrite" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "MemtoReg" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5546] ROM "ID_EX_Imm_R" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ID_EX_Imm_SB" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5818] HDL ADVISOR - The operator resource <adder> is shared. To prevent sharing consider applying a KEEP on the output of the operator [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:729]
+INFO: [Synth 8-5546] ROM "regfile_reg[0]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[1]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[2]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[3]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[4]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[5]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[6]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[7]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[8]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[9]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[10]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[11]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[12]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[13]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[14]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[15]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[16]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[17]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[18]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[19]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[20]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[21]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[22]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[23]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[24]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[25]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[26]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[27]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[28]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[29]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[30]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regfile_reg[31]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rdData10" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rdData20" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5818] HDL ADVISOR - The operator resource <adder> is shared. To prevent sharing consider applying a KEEP on the output of the operator [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:416]
+INFO: [Synth 8-5845] Not enough pipeline registers after wide multiplier. Recommended levels of pipeline registers is 4 [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:408]
+INFO: [Synth 8-5546] ROM "custom_sel" won't be mapped to RAM because it is too sparse
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                      s0 |                              000 |                              000
+                      s1 |                              001 |                              001
+                      s2 |                              010 |                              010
+                      s3 |                              011 |                              011
+                      s4 |                              100 |                              100
+                      s5 |                              101 |                              101
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'curr_state_reg' using encoding 'sequential' in module 'controlpath'
+WARNING: [Synth 8-327] inferring latch for variable 'alu_out_reg' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:720]
+WARNING: [Synth 8-327] inferring latch for variable 'alu_out_branch_reg' [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:629]
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 402.320 ; gain = 192.910
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     54 Bit       Adders := 1     
+	   2 Input     35 Bit       Adders := 1     
+	   2 Input     32 Bit       Adders := 3     
+	   3 Input     32 Bit       Adders := 2     
+	   2 Input     31 Bit       Adders := 2     
+	   2 Input     28 Bit       Adders := 2     
+	   5 Input      8 Bit       Adders := 1     
+	  31 Input      6 Bit       Adders := 2     
+	   2 Input      6 Bit       Adders := 1     
+	   3 Input      6 Bit       Adders := 2     
+	  27 Input      5 Bit       Adders := 1     
+	   2 Input      4 Bit       Adders := 1     
+	   3 Input      4 Bit       Adders := 2     
++---XORs : 
+	   2 Input     32 Bit         XORs := 1     
+	   2 Input      1 Bit         XORs := 3     
++---Registers : 
+	               32 Bit    Registers := 104   
+	               27 Bit    Registers := 2     
+	               26 Bit    Registers := 3     
+	               21 Bit    Registers := 1     
+	               20 Bit    Registers := 1     
+	                7 Bit    Registers := 6     
+	                6 Bit    Registers := 5     
+	                5 Bit    Registers := 6     
+	                4 Bit    Registers := 1     
+	                3 Bit    Registers := 6     
+	                2 Bit    Registers := 3     
+	                1 Bit    Registers := 30    
++---Multipliers : 
+	                32x32  Multipliers := 1     
++---Muxes : 
+	   2 Input     35 Bit        Muxes := 34    
+	   3 Input     32 Bit        Muxes := 7     
+	   4 Input     32 Bit        Muxes := 1     
+	  14 Input     32 Bit        Muxes := 3     
+	   2 Input     32 Bit        Muxes := 28    
+	   2 Input     31 Bit        Muxes := 7     
+	   2 Input     30 Bit        Muxes := 2     
+	   2 Input     29 Bit        Muxes := 2     
+	   2 Input     28 Bit        Muxes := 3     
+	   2 Input     27 Bit        Muxes := 34    
+	   4 Input     27 Bit        Muxes := 1     
+	   2 Input     26 Bit        Muxes := 7     
+	   2 Input     25 Bit        Muxes := 2     
+	   2 Input     24 Bit        Muxes := 2     
+	   2 Input     23 Bit        Muxes := 2     
+	   2 Input     22 Bit        Muxes := 2     
+	   2 Input     21 Bit        Muxes := 2     
+	   2 Input     20 Bit        Muxes := 2     
+	   2 Input     19 Bit        Muxes := 2     
+	   2 Input     18 Bit        Muxes := 2     
+	   2 Input     17 Bit        Muxes := 2     
+	   2 Input     16 Bit        Muxes := 2     
+	   2 Input     15 Bit        Muxes := 2     
+	   2 Input     14 Bit        Muxes := 2     
+	   2 Input     13 Bit        Muxes := 2     
+	   2 Input     12 Bit        Muxes := 2     
+	   2 Input     11 Bit        Muxes := 2     
+	   2 Input     10 Bit        Muxes := 2     
+	   2 Input      9 Bit        Muxes := 2     
+	   2 Input      8 Bit        Muxes := 2     
+	   2 Input      7 Bit        Muxes := 2     
+	   2 Input      6 Bit        Muxes := 4     
+	   3 Input      6 Bit        Muxes := 1     
+	   2 Input      5 Bit        Muxes := 2     
+	   2 Input      4 Bit        Muxes := 5     
+	   5 Input      4 Bit        Muxes := 2     
+	   3 Input      4 Bit        Muxes := 1     
+	   6 Input      3 Bit        Muxes := 1     
+	   7 Input      3 Bit        Muxes := 1     
+	   2 Input      3 Bit        Muxes := 5     
+	   5 Input      3 Bit        Muxes := 1     
+	   2 Input      2 Bit        Muxes := 9     
+	   4 Input      2 Bit        Muxes := 2     
+	   3 Input      2 Bit        Muxes := 3     
+	   5 Input      2 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 83    
+	   5 Input      1 Bit        Muxes := 4     
+	   3 Input      1 Bit        Muxes := 3     
+	   6 Input      1 Bit        Muxes := 5     
+	   4 Input      1 Bit        Muxes := 2     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+Module Done_Multiplexer_2ch 
+Detailed RTL Component Info : 
++---Muxes : 
+	   2 Input      1 Bit        Muxes := 1     
+Module Instruction_Memory_Unit 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 16    
+Module regbank 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 35    
++---Muxes : 
+	   2 Input      2 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 34    
+Module Multiplexer_2ch 
+Detailed RTL Component Info : 
++---Muxes : 
+	   3 Input     32 Bit        Muxes := 1     
+Module controlpath 
+Detailed RTL Component Info : 
++---Registers : 
+	                7 Bit    Registers := 3     
+	                4 Bit    Registers := 1     
+	                3 Bit    Registers := 1     
+	                1 Bit    Registers := 9     
++---Muxes : 
+	   2 Input      4 Bit        Muxes := 3     
+	   5 Input      4 Bit        Muxes := 2     
+	   3 Input      4 Bit        Muxes := 1     
+	   6 Input      3 Bit        Muxes := 1     
+	   7 Input      3 Bit        Muxes := 1     
+	   2 Input      3 Bit        Muxes := 1     
+	   5 Input      3 Bit        Muxes := 1     
+	   4 Input      2 Bit        Muxes := 1     
+	   2 Input      2 Bit        Muxes := 6     
+	   3 Input      2 Bit        Muxes := 1     
+	   5 Input      1 Bit        Muxes := 1     
+	   3 Input      1 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 3     
+	   6 Input      1 Bit        Muxes := 5     
+Module datapath 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 1     
++---Registers : 
+	               32 Bit    Registers := 17    
+	               21 Bit    Registers := 1     
+	               20 Bit    Registers := 1     
+	                5 Bit    Registers := 3     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   4 Input     32 Bit        Muxes := 1     
+	   5 Input      2 Bit        Muxes := 1     
+	   5 Input      1 Bit        Muxes := 2     
+Module Alu_RISCV 
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input     32 Bit       Adders := 1     
++---XORs : 
+	   2 Input     32 Bit         XORs := 1     
++---Multipliers : 
+	                32x32  Multipliers := 1     
++---Muxes : 
+	  14 Input     32 Bit        Muxes := 3     
+Module Alu_RISCV_BRANCH 
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input     32 Bit       Adders := 1     
+Module Positregbank 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 34    
++---Muxes : 
+	   2 Input      1 Bit        Muxes := 34    
+Module Posit_Multiplexer_2ch 
+Detailed RTL Component Info : 
++---Muxes : 
+	   3 Input     32 Bit        Muxes := 1     
+Module Posit_extract_block 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 2     
+	   2 Input     31 Bit       Adders := 2     
+	  31 Input      6 Bit       Adders := 2     
++---Registers : 
+	               27 Bit    Registers := 2     
+	                6 Bit    Registers := 2     
+	                3 Bit    Registers := 2     
+	                1 Bit    Registers := 6     
++---Muxes : 
+	   2 Input     31 Bit        Muxes := 6     
+	   2 Input     30 Bit        Muxes := 2     
+	   2 Input     29 Bit        Muxes := 2     
+	   2 Input     28 Bit        Muxes := 2     
+	   2 Input     27 Bit        Muxes := 2     
+	   2 Input     26 Bit        Muxes := 2     
+	   2 Input     25 Bit        Muxes := 2     
+	   2 Input     24 Bit        Muxes := 2     
+	   2 Input     23 Bit        Muxes := 2     
+	   2 Input     22 Bit        Muxes := 2     
+	   2 Input     21 Bit        Muxes := 2     
+	   2 Input     20 Bit        Muxes := 2     
+	   2 Input     19 Bit        Muxes := 2     
+	   2 Input     18 Bit        Muxes := 2     
+	   2 Input     17 Bit        Muxes := 2     
+	   2 Input     16 Bit        Muxes := 2     
+	   2 Input     15 Bit        Muxes := 2     
+	   2 Input     14 Bit        Muxes := 2     
+	   2 Input     13 Bit        Muxes := 2     
+	   2 Input     12 Bit        Muxes := 2     
+	   2 Input     11 Bit        Muxes := 2     
+	   2 Input     10 Bit        Muxes := 2     
+	   2 Input      9 Bit        Muxes := 2     
+	   2 Input      8 Bit        Muxes := 2     
+	   2 Input      7 Bit        Muxes := 2     
+	   2 Input      6 Bit        Muxes := 2     
+	   2 Input      5 Bit        Muxes := 2     
+	   2 Input      4 Bit        Muxes := 2     
+	   2 Input      3 Bit        Muxes := 2     
+Module add_block_Posit 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     28 Bit       Adders := 2     
+	   5 Input      8 Bit       Adders := 1     
+	   2 Input      6 Bit       Adders := 1     
+	  27 Input      5 Bit       Adders := 1     
+	   2 Input      4 Bit       Adders := 1     
++---XORs : 
+	   2 Input      1 Bit         XORs := 1     
++---Registers : 
+	               32 Bit    Registers := 1     
+	               26 Bit    Registers := 1     
+	                6 Bit    Registers := 1     
+	                3 Bit    Registers := 1     
+	                1 Bit    Registers := 2     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 27    
+	   2 Input     28 Bit        Muxes := 1     
+	   2 Input     27 Bit        Muxes := 28    
+	   2 Input     26 Bit        Muxes := 2     
+	   2 Input      6 Bit        Muxes := 2     
+	   2 Input      3 Bit        Muxes := 2     
+	   2 Input      1 Bit        Muxes := 2     
+Module mul_block_Posit 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     54 Bit       Adders := 1     
+	   3 Input      6 Bit       Adders := 1     
+	   3 Input      4 Bit       Adders := 1     
++---XORs : 
+	   2 Input      1 Bit         XORs := 1     
++---Registers : 
+	               26 Bit    Registers := 1     
+	                6 Bit    Registers := 1     
+	                3 Bit    Registers := 1     
+	                1 Bit    Registers := 3     
++---Muxes : 
+	   2 Input     26 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 1     
+Module div_block_Posit 
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input      6 Bit       Adders := 1     
+	   3 Input      4 Bit       Adders := 1     
++---XORs : 
+	   2 Input      1 Bit         XORs := 1     
++---Registers : 
+	               26 Bit    Registers := 1     
+	                6 Bit    Registers := 1     
+	                3 Bit    Registers := 1     
+	                1 Bit    Registers := 4     
++---Muxes : 
+	   2 Input     27 Bit        Muxes := 4     
+	   2 Input     26 Bit        Muxes := 2     
+	   2 Input      1 Bit        Muxes := 6     
+Module Posit_encoder_block 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     35 Bit       Adders := 1     
++---Registers : 
+	               32 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     35 Bit        Muxes := 34    
+	   2 Input     32 Bit        Muxes := 1     
+	   2 Input     31 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 1     
+Module Posit_controlpath 
+Detailed RTL Component Info : 
++---Registers : 
+	                7 Bit    Registers := 3     
+	                2 Bit    Registers := 3     
+	                1 Bit    Registers := 3     
++---Muxes : 
+	   4 Input      2 Bit        Muxes := 1     
+	   2 Input      2 Bit        Muxes := 2     
+	   3 Input      2 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 1     
+	   4 Input      1 Bit        Muxes := 2     
+	   5 Input      1 Bit        Muxes := 1     
+Module Posit_datapath 
+Detailed RTL Component Info : 
++---Registers : 
+	                5 Bit    Registers := 3     
+	                1 Bit    Registers := 2     
+Module PositMultiplexer3c_h 
+Detailed RTL Component Info : 
++---Muxes : 
+	   3 Input      1 Bit        Muxes := 1     
+Module Posit_Multiplexer_3ch_reg_N 
+Detailed RTL Component Info : 
++---Muxes : 
+	   3 Input      6 Bit        Muxes := 1     
+Module Posit_Multiplexer_3ch_exp 
+Detailed RTL Component Info : 
++---Muxes : 
+	   3 Input      2 Bit        Muxes := 1     
+Module Posit_Multiplexer_3ch_frac 
+Detailed RTL Component Info : 
++---Muxes : 
+	   4 Input     27 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 120 (col length:60)
+BRAMs: 150 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5545] ROM "c" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5845] Not enough pipeline registers after wide multiplier. Recommended levels of pipeline registers is 4 [C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.srcs/sources_1/new/RV32IMF_XPosit_2_Rocc.v:742]
+DSP Report: Generating DSP alu_out0, operation Mode is: A*B.
+DSP Report: operator alu_out0 is absorbed into DSP alu_out0.
+DSP Report: operator alu_out0 is absorbed into DSP alu_out0.
+DSP Report: Generating DSP alu_out0, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator alu_out0 is absorbed into DSP alu_out0.
+DSP Report: operator alu_out0 is absorbed into DSP alu_out0.
+DSP Report: Generating DSP alu_out0, operation Mode is: A*B.
+DSP Report: operator alu_out0 is absorbed into DSP alu_out0.
+DSP Report: operator alu_out0 is absorbed into DSP alu_out0.
+DSP Report: Generating DSP alu_out0, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator alu_out0 is absorbed into DSP alu_out0.
+DSP Report: operator alu_out0 is absorbed into DSP alu_out0.
+DSP Report: Generating DSP mul_Result_frac2, operation Mode is: A*B.
+DSP Report: operator mul_Result_frac2 is absorbed into DSP mul_Result_frac2.
+DSP Report: operator mul_Result_frac2 is absorbed into DSP mul_Result_frac2.
+DSP Report: Generating DSP mul_Result_frac2, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator mul_Result_frac2 is absorbed into DSP mul_Result_frac2.
+DSP Report: operator mul_Result_frac2 is absorbed into DSP mul_Result_frac2.
+DSP Report: Generating DSP mul_Result_frac2, operation Mode is: A*B.
+DSP Report: operator mul_Result_frac2 is absorbed into DSP mul_Result_frac2.
+DSP Report: operator mul_Result_frac2 is absorbed into DSP mul_Result_frac2.
+DSP Report: Generating DSP mul_Result_frac2, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator mul_Result_frac2 is absorbed into DSP mul_Result_frac2.
+DSP Report: operator mul_Result_frac2 is absorbed into DSP mul_Result_frac2.
+INFO: [Synth 8-5546] ROM "RISCV_uut1/control_RISCV/ALU_srcA0" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "RISCV_uut1/control_RISCV/ALU_srcB0" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "RISCV_uut1/control_RISCV/PC_src1" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "RISCV_uut1/control_RISCV/MemWrite0" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "RISCV_uut1/datapath_RISCV/ID_EX_Imm_R" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "RISCV_uut1/datapath_RISCV/ID_EX_Imm_SB" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_IR_reg[10]' (FD) to 'RISCV_uut1/datapath_RISCV/dr_reg[3]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_IR_reg[11]' (FD) to 'RISCV_uut1/datapath_RISCV/dr_reg[4]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_IR_reg[9]' (FD) to 'RISCV_uut1/datapath_RISCV/dr_reg[2]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_IR_reg[8]' (FD) to 'RISCV_uut1/datapath_RISCV/dr_reg[1]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_IR_reg[7]' (FD) to 'RISCV_uut1/datapath_RISCV/dr_reg[0]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_IR_reg[18]' (FD) to 'RISCV_uut1/datapath_RISCV/sr1_reg[3]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_IR_reg[19]' (FD) to 'RISCV_uut1/datapath_RISCV/sr1_reg[4]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_IR_reg[17]' (FD) to 'RISCV_uut1/datapath_RISCV/sr1_reg[2]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_IR_reg[16]' (FD) to 'RISCV_uut1/datapath_RISCV/sr1_reg[1]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_IR_reg[15]' (FD) to 'RISCV_uut1/datapath_RISCV/sr1_reg[0]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_IR_reg[23]' (FD) to 'RISCV_uut1/datapath_RISCV/sr2_reg[3]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_IR_reg[24]' (FD) to 'RISCV_uut1/datapath_RISCV/sr2_reg[4]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_IR_reg[22]' (FD) to 'RISCV_uut1/datapath_RISCV/sr2_reg[2]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_IR_reg[21]' (FD) to 'RISCV_uut1/datapath_RISCV/sr2_reg[1]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_IR_reg[20]' (FD) to 'RISCV_uut1/datapath_RISCV/sr2_reg[0]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_IR_reg[0]' (FD) to 'RISCV_uut1/control_RISCV/opcode_reg[0]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_IR_reg[2]' (FD) to 'RISCV_uut1/control_RISCV/opcode_reg[2]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_IR_reg[6]' (FD) to 'RISCV_uut1/control_RISCV/opcode_reg[6]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_IR_reg[5]' (FD) to 'RISCV_uut1/control_RISCV/opcode_reg[5]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_IR_reg[4]' (FD) to 'RISCV_uut1/control_RISCV/opcode_reg[4]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_IR_reg[3]' (FD) to 'RISCV_uut1/control_RISCV/opcode_reg[3]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_IR_reg[1]' (FD) to 'RISCV_uut1/control_RISCV/opcode_reg[1]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_IR_reg[13]' (FD) to 'RISCV_uut1/control_RISCV/funct3_reg[1]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_IR_reg[12]' (FD) to 'RISCV_uut1/control_RISCV/funct3_reg[0]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_IR_reg[28]' (FD) to 'RISCV_uut1/control_RISCV/funct7_reg[3]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_IR_reg[26]' (FD) to 'RISCV_uut1/control_RISCV/funct7_reg[1]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_IR_reg[27]' (FD) to 'RISCV_uut1/control_RISCV/funct7_reg[2]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_IR_reg[25]' (FD) to 'RISCV_uut1/control_RISCV/funct7_reg[0]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_IR_reg[30]' (FD) to 'RISCV_uut1/control_RISCV/funct7_reg[5]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_IR_reg[31]' (FD) to 'RISCV_uut1/control_RISCV/funct7_reg[6]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_IR_reg[29]' (FD) to 'RISCV_uut1/control_RISCV/funct7_reg[4]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (Posit_FPU_32_uut2/posit_mul_block/carry_exp_reg)
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (Posit_FPU_32_uut2/decoder/\A_frac_reg[26] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (Posit_FPU_32_uut2/decoder/\B_frac_reg[26] )
+INFO: [Synth 8-3886] merging instance 'Posit_FPU_32_uut2/posit_div/div_Result_exp_reg[2]' (FD) to 'Posit_FPU_32_uut2/posit_div/div_Result_reg_S_reg'
+INFO: [Synth 8-3886] merging instance 'Posit_FPU_32_uut2/posit_mul_block/mul_Result_exp_reg[2]' (FD) to 'Posit_FPU_32_uut2/posit_mul_block/mul_Result_reg_S_reg'
+INFO: [Synth 8-3886] merging instance 'Posit_FPU_32_uut2/posit_add_block/add_Result_exp_reg[2]' (FD) to 'Posit_FPU_32_uut2/posit_add_block/add_Result_reg_S_reg'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_R_reg[0]' (FDE) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_R_reg[1]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_SB_reg[0]' (FDE) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_SB_reg[1]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_R_reg[1]' (FDE) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_R_reg[2]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_SB_reg[1]' (FDE) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_SB_reg[2]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_R_reg[2]' (FDE) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_R_reg[3]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_SB_reg[2]' (FDE) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_SB_reg[3]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_R_reg[3]' (FDE) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_R_reg[4]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_SB_reg[3]' (FDE) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_SB_reg[4]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_R_reg[4]' (FDE) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_R_reg[5]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_SB_reg[4]' (FDE) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_SB_reg[5]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_R_reg[5]' (FDE) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_R_reg[6]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_SB_reg[5]' (FDE) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_SB_reg[6]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_R_reg[6]' (FDE) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_R_reg[7]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_SB_reg[6]' (FDE) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_SB_reg[7]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_R_reg[7]' (FDE) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_R_reg[8]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_SB_reg[7]' (FDE) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_SB_reg[8]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_R_reg[8]' (FDE) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_R_reg[9]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_SB_reg[8]' (FDE) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_SB_reg[9]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_R_reg[9]' (FDE) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_R_reg[10]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_SB_reg[9]' (FDE) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_SB_reg[10]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_R_reg[10]' (FDE) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_R_reg[11]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_SB_reg[10]' (FDE) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_SB_reg[11]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_R_reg[11]' (FDE) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_R_reg[12]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_SB_reg[11]' (FDE) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_SB_reg[12]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_R_reg[12]' (FDE) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_R_reg[13]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_SB_reg[12]' (FDE) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_SB_reg[13]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_R_reg[13]' (FDE) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_R_reg[14]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_SB_reg[13]' (FDE) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_SB_reg[14]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_R_reg[14]' (FDE) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_R_reg[15]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_SB_reg[14]' (FDE) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_SB_reg[15]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_R_reg[15]' (FDE) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_R_reg[16]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_SB_reg[15]' (FDE) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_SB_reg[16]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_R_reg[16]' (FDE) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_R_reg[17]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_SB_reg[16]' (FDE) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_SB_reg[17]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_R_reg[17]' (FDE) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_R_reg[18]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_SB_reg[17]' (FDE) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_SB_reg[18]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_R_reg[18]' (FDE) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_R_reg[19]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_SB_reg[18]' (FDE) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_SB_reg[19]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_R_reg[19]' (FDE) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_R_reg[20]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_IR_reg[14]' (FD) to 'RISCV_uut1/control_RISCV/funct3_reg[2]'
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[11][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[10][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[9][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[8][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[14][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[13][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[12][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[7][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[6][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[5][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[4][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[3][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[2][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[1][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[11][1] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[10][1] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[9][1] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[8][1] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[14][1] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[13][1] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[12][1] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[7][1] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[6][1] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[5][1] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[4][1] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[3][1] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[2][1] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[1][1] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[0][1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[11][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[10][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[9][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[8][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[14][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[13][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[12][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[7][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[6][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[5][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[4][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[3][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[2][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[1][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[0][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[11][3] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[10][3] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[9][3] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[8][3] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[14][3] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[13][3] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[12][3] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[7][3] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[6][3] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[5][3] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[4][3] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[3][3] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[2][3] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[1][3] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[0][3] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[11][4] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[10][4] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[9][4] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[8][4] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[14][4] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[13][4] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[12][4] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[7][4] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[6][4] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[5][4] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[4][4] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[3][4] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[2][4] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[1][4] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[0][4] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[11][5] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[10][5] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[9][5] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[8][5] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[14][5] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[13][5] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[12][5] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[7][5] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[6][5] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[5][5] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[4][5] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[3][5] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[2][5] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[1][5] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[0][5] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[11][6] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[10][6] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[9][6] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[8][6] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[14][6] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[13][6] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\RISCV_uut1/IF_MEM/memory_reg[12][6] )
+INFO: [Common 17-14] Message 'Synth 8-3333' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_reg[12]' (FD) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_reg[13]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_reg[13]' (FD) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_reg[14]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_reg[14]' (FD) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_reg[15]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_reg[15]' (FD) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_reg[16]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_reg[16]' (FD) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_reg[17]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_reg[17]' (FD) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_reg[18]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_reg[18]' (FD) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_reg[19]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_reg[19]' (FD) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_reg[20]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_reg[20]' (FD) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_reg[21]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_reg[21]' (FD) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_reg[22]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_reg[22]' (FD) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_reg[23]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_reg[23]' (FD) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_reg[24]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_reg[24]' (FD) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_reg[25]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_reg[25]' (FD) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_reg[26]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_reg[26]' (FD) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_reg[27]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_reg[27]' (FD) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_reg[28]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_reg[28]' (FD) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_reg[29]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_reg[29]' (FD) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_reg[30]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_reg[30]' (FD) to 'RISCV_uut1/datapath_RISCV/ID_EX_Imm_reg[31]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/IF_MEM/data_out_reg[12]' (FD) to 'RISCV_uut1/IF_MEM/data_out_reg[31]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/IF_ID_IR_reg[31]' (FD) to 'RISCV_uut1/datapath_RISCV/IF_ID_IR_reg[12]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/control_RISCV/funct7_reg[6]' (FD) to 'RISCV_uut1/control_RISCV/funct3_reg[0]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/EX_MEM_IR_reg[12]' (FD) to 'RISCV_uut1/datapath_RISCV/EX_MEM_IR_reg[31]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/datapath_RISCV/MEM_WB_IR_reg[12]' (FD) to 'RISCV_uut1/datapath_RISCV/MEM_WB_IR_reg[31]'
+INFO: [Synth 8-3886] merging instance 'RISCV_uut1/control_RISCV/type_reg[1]' (FDE) to 'RISCV_uut1/control_RISCV/type_reg[0]'
+INFO: [Synth 8-3886] merging instance 'Posit_FPU_32_uut2/data_path/xs2_reg' (FD) to 'Posit_FPU_32_uut2/control_path/custom_funct7_reg[6]'
+INFO: [Common 17-14] Message 'Synth 8-3886' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[8][31]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[8][30]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[8][29]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[8][28]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[8][27]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[8][26]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[8][25]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[8][24]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[8][23]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[8][22]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[8][21]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[8][20]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[8][19]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[8][18]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[8][17]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[8][16]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[8][15]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[8][14]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[8][13]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[8][12]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[8][11]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[8][10]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[8][9]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[8][8]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[8][7]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[8][6]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[8][5]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[8][4]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[8][3]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[8][2]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[8][1]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[8][0]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[9][31]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[9][30]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[9][29]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[9][28]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[9][27]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[9][26]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[9][25]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[9][24]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[9][23]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[9][22]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[9][21]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[9][20]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[9][19]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[9][18]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[9][17]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[9][16]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[9][15]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[9][14]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[9][13]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[9][12]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[9][11]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[9][10]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[9][9]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[9][8]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[9][7]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[9][6]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[9][5]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[9][4]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[9][3]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[9][2]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[9][1]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[9][0]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[10][31]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[10][30]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[10][29]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[10][28]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[10][27]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[10][26]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[10][25]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[10][24]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[10][23]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[10][22]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[10][21]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[10][20]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[10][19]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[10][18]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[10][17]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[10][16]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[10][15]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[10][14]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[10][13]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[10][12]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[10][11]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[10][10]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[10][9]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[10][8]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[10][7]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[10][6]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[10][5]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[10][4]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[10][3]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[10][2]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[10][1]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[10][0]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[11][31]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[11][30]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[11][29]) is unused and will be removed from module regbank.
+WARNING: [Synth 8-3332] Sequential element (regfile_reg[11][28]) is unused and will be removed from module regbank.
+INFO: [Common 17-14] Message 'Synth 8-3332' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:34 ; elapsed = 00:00:35 . Memory (MB): peak = 572.457 ; gain = 363.047
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Preliminary Mapping  Report (see note below)
++----------------------+--------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name           | RTL Object                     | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++----------------------+--------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|RV32IMF_XPosit_2_Rocc | RISCV_uut1/MEM_DATA/memory_reg | 256 x 32(READ_FIRST)   | W | R |                        |   |   | Port A           | 1      | 0      | 
++----------------------+--------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+Note: The table above is a preliminary report that shows the Block RAMs at the current stage of the synthesis flow. Some Block RAMs may be reimplemented as non Block RAM primitives later in the synthesis flow. Multiple instantiated Block RAMs are reported only once. 
+
+DSP: Preliminary Mapping  Report (see note below)
++----------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name     | DSP Mapping    | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++----------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Alu_RISCV       | A*B            | 18     | 16     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|Alu_RISCV       | (PCIN>>17)+A*B | 16     | 16     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|Alu_RISCV       | A*B            | 18     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|Alu_RISCV       | (PCIN>>17)+A*B | 18     | 16     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul_block_Posit | A*B            | 18     | 11     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul_block_Posit | (PCIN>>17)+A*B | 11     | 11     | -      | -      | 20     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul_block_Posit | A*B            | 18     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul_block_Posit | (PCIN>>17)+A*B | 18     | 11     | -      | -      | 37     | 0    | 0    | -    | -    | -     | 0    | 0    | 
++----------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:34 ; elapsed = 00:00:35 . Memory (MB): peak = 572.457 ; gain = 363.047
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-4480] The timing for the instance RISCV_uut1/MEM_DATA/memory_reg (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance RISCV_uut1/MEM_DATA/memory_reg (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:35 ; elapsed = 00:00:37 . Memory (MB): peak = 577.477 ; gain = 368.066
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:36 ; elapsed = 00:00:37 . Memory (MB): peak = 577.477 ; gain = 368.066
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:36 ; elapsed = 00:00:37 . Memory (MB): peak = 577.477 ; gain = 368.066
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:37 ; elapsed = 00:00:38 . Memory (MB): peak = 577.477 ; gain = 368.066
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:37 ; elapsed = 00:00:38 . Memory (MB): peak = 577.477 ; gain = 368.066
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:37 ; elapsed = 00:00:38 . Memory (MB): peak = 577.477 ; gain = 368.066
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:37 ; elapsed = 00:00:38 . Memory (MB): peak = 577.477 ; gain = 368.066
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Static Shift Register Report:
++----------------------+-----------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|Module Name           | RTL Name                                            | Length | Width | Reset Signal | Pull out first Reg | Pull out last Reg | SRL16E | SRLC32E | 
++----------------------+-----------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|RV32IMF_XPosit_2_Rocc | RISCV_uut1/datapath_RISCV/xd_reg                    | 3      | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|RV32IMF_XPosit_2_Rocc | Posit_FPU_32_uut2/control_path/custom_funct7_reg[5] | 3      | 5     | NO           | NO                 | YES               | 5      | 0       | 
+|RV32IMF_XPosit_2_Rocc | Posit_FPU_32_uut2/control_path/custom_opcode_reg[6] | 3      | 4     | NO           | NO                 | NO                | 4      | 0       | 
+|RV32IMF_XPosit_2_Rocc | Posit_FPU_32_uut2/data_path/sr1_reg[2]              | 3      | 3     | NO           | NO                 | YES               | 3      | 0       | 
+|RV32IMF_XPosit_2_Rocc | Posit_FPU_32_uut2/data_path/sr2_reg[4]              | 3      | 5     | NO           | NO                 | YES               | 5      | 0       | 
+|RV32IMF_XPosit_2_Rocc | Posit_FPU_32_uut2/data_path/dr_reg[2]               | 3      | 3     | NO           | NO                 | YES               | 3      | 0       | 
+|RV32IMF_XPosit_2_Rocc | Posit_FPU_32_uut2/data_path/xs1_reg                 | 3      | 1     | NO           | NO                 | YES               | 1      | 0       | 
++----------------------+-----------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |BUFG     |     2|
+|2     |CARRY4   |   669|
+|3     |DSP48E1  |     7|
+|4     |LUT1     |    88|
+|5     |LUT2     |   239|
+|6     |LUT3     |  1354|
+|7     |LUT4     |   180|
+|8     |LUT5     |  1726|
+|9     |LUT6     |   696|
+|10    |MUXF7    |    65|
+|11    |RAMB18E1 |     1|
+|12    |SRL16E   |    22|
+|13    |FDRE     |  1278|
+|14    |FDSE     |     3|
+|15    |LDC      |    64|
+|16    |IBUF     |     3|
+|17    |OBUF     |    33|
++------+---------+------+
+
+Report Instance Areas: 
++------+----------------------+----------------------------+------+
+|      |Instance              |Module                      |Cells |
++------+----------------------+----------------------------+------+
+|1     |top                   |                            |  6430|
+|2     |  Posit_FPU_32_uut2   |PositFPU_32                 |  3495|
+|3     |    posit_exp         |Posit_Multiplexer_3ch_exp   |     2|
+|4     |    posit_reg_N       |Posit_Multiplexer_3ch_reg_N |     6|
+|5     |    posit_reg_S       |PositMultiplexer3c_h        |     1|
+|6     |    PositRegFile      |Positregbank                |   838|
+|7     |    Posit_ID_EX_A     |Posit_Multiplexer_2ch       |    31|
+|8     |    Posit_ID_EX_B     |Posit_Multiplexer_2ch_1     |    30|
+|9     |    control_path      |Posit_controlpath           |   198|
+|10    |    data_path         |Posit_datapath              |    92|
+|11    |    decoder           |Posit_extract_block         |   966|
+|12    |    encoder           |Posit_encoder_block         |    32|
+|13    |    posit_add_block   |add_block_Posit             |    80|
+|14    |    posit_div         |div_block_Posit             |  1077|
+|15    |    posit_frac        |Posit_Multiplexer_3ch_frac  |    26|
+|16    |    posit_mul_block   |mul_block_Posit             |   116|
+|17    |  RISCV_uut1          |RISC_V                      |  2895|
+|18    |    ALU_MODULE        |Alu_RISCV                   |  1425|
+|19    |    ALU_MODULE_BRANCH |Alu_RISCV_BRANCH            |    49|
+|20    |    EX_MUX_A          |Multiplexer_2ch             |    63|
+|21    |    EX_MUX_B          |Multiplexer_2ch_0           |    38|
+|22    |    ID_REGbank        |regbank                     |   450|
+|23    |    IF_MEM            |Instruction_Memory_Unit     |    22|
+|24    |    MEM_DATA          |Data_Memory_Unit            |     1|
+|25    |    control_RISCV     |controlpath                 |   259|
+|26    |    datapath_RISCV    |datapath                    |   587|
++------+----------------------+----------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:37 ; elapsed = 00:00:38 . Memory (MB): peak = 577.477 ; gain = 368.066
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 2447 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:36 ; elapsed = 00:00:35 . Memory (MB): peak = 577.477 ; gain = 368.066
+Synthesis Optimization Complete : Time (s): cpu = 00:00:37 ; elapsed = 00:00:38 . Memory (MB): peak = 577.477 ; gain = 368.066
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-17] Analyzing 744 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 1 inverter(s) to 64 load pin(s).
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 64 instances were transformed.
+  LDC => LDCE (inverted pins: G): 64 instances
+
+INFO: [Common 17-83] Releasing license: Synthesis
+366 Infos, 254 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:39 ; elapsed = 00:00:38 . Memory (MB): peak = 601.160 ; gain = 391.750
+INFO: [Common 17-1381] The checkpoint 'C:/Users/Ashley Edwin Delwin/RV32IMF_XPosit_2_RoCC/RV32IMF_XPosit_2_RoCC.runs/synth_1/RV32IMF_XPosit_2_Rocc.dcp' has been generated.
+report_utilization: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.032 . Memory (MB): peak = 601.160 ; gain = 0.000
+INFO: [Common 17-206] Exiting Vivado at Mon May 09 12:23:30 2022...
